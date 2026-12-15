@@ -88,6 +88,18 @@
 <img src="https://raw.githubusercontent.com/ericrubio589/calendarBox/master/chrisworking.png" style="width:70%; margin:0 15%; border-radius:10px;" />
 </div>
 
+<!-- SCREEN 3: Placeholder Text -->
+<div class="screen" id="screen4" style="text-align:center;">
+<h1>Grinch Day</h1>
+<img src="https://raw.githubusercontent.com/ericrubio589/calendarBox/master/grinch2.png" style="width:70%; margin:0 15%; border-radius:10px;" />
+</div>
+
+<!-- SCREEN 3: Placeholder Text -->
+<div class="screen" id="screen5" style="text-align:center;">
+<h1>Snowman</h1>
+<img src="https://raw.githubusercontent.com/ericrubio589/calendarBox/master/snowman.png" style="width:70%; margin:0 15%; border-radius:10px;" />
+</div>    
+
 <script>
     let index = 0;
     const screens = document.querySelectorAll('.screen');
@@ -96,7 +108,7 @@
         screens[index].classList.remove('active');
         index = (index + 1) % screens.length;
         screens[index].classList.add('active');
-    }, 40000); // 40 seconds rotation
+    }, 10000); // 10 seconds rotation
 </script>
 
 </body>
